@@ -76,11 +76,11 @@ I have interests outside programming, and these are some of the things I enjoy d
 
 ---
 
-### 📺 K-Dramas
+### **📺 Favorite K-Dramas**
 
 <div align="center">
-
-<img src="./images/kdrama.jpg" width="85%" alt="K-drama"/>
+<!-- K-DRAMAS -->
+<img src="./images/Kdrama.jpg" width="300" alt="K-drama">
 
 </div>
 
@@ -93,20 +93,21 @@ I enjoy watching Korean dramas, exploring different genres, and getting immersed
 **⭐ Favorite Anime: 86 -EIGHTY SIX-**
 
 <div align="center">
-
-<img src="./images/eighty-six.jpg" width="85%" alt="86 Eighty Six anime"/>
-
+  
+<!-- ANIME: 86 -EIGHTY SIX- -->
+<img src="./images/Anime.jpg" width="300" alt="86 Eighty Six">
 </div>
 
 I enjoy anime for its storytelling, characters, and imaginative worlds. One of my favorites is 86 -EIGHTY SIX-.
 
 ---
 
-### 🎮 Mobile Legends: Bang Bang
+### 🎮 **Favorite Games: Mobile Legends: Bang Bang**
 
 <div align="center">
 
-<img src="./images/mlbb.jpg" width="85%" alt="Mobile Legends Bang Bang"/>
+<!-- MOBILE LEGENDS -->
+<img src="./images/Games.jpg" width="300" alt="Mobile Legends">
 
 </div>
 
@@ -114,24 +115,25 @@ I enjoy playing Mobile Legends during my free time. It's one of the games I play
 
 ---
 
-### 📖 Manga
-
+### **📖 Favorite Manga: Wistoria: Wind and Sword**
 <div align="center">
 
 <img src="./images/manga.jpg" width="85%" alt="Manga"/>
 
+<!-- MANGA -->
+<img src="./images/Manga.jpg" width="300" alt="Manga">
 </div>
 
 I enjoy reading manga and discovering different genres, stories, and interesting characters.
 
 ---
 
-### 📚 Manhwa
+### **📚 Favorite Manhwa: Solo Leveling**
 
 <div align="center">
 
-<img src="./images/manhwa.jpg" width="85%" alt="Manhwa"/>
-
+<!-- MANHWA -->
+<img src="./images/manwha.jpg" width="300" alt="Manhwa">
 </div>
 
 I also enjoy reading manhwa, especially exploring its unique art styles, characters, and storylines.
@@ -158,26 +160,6 @@ Here are some of my academic activities, programming exercises, and projects tha
 More projects coming soon as I continue learning, experimenting, and improving my programming skills.
 
 [![Repositories](https://img.shields.io/badge/Explore-My_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yurizz-sudo?tab=repositories)
-
----
-
-<!-- ========================================= -->
-<!--             GITHUB STATISTICS             -->
-<!-- ========================================= -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yurizz-sudo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yurizz-sudo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Yurizz-sudo&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8"/>
-
-</div>
 
 ---
 
