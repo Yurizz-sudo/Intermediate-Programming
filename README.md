@@ -43,11 +43,11 @@ I believe there's always something new to learn, whether through experiences, ch
 
 ### 💻 Programming & Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java" />
+<img src="https://skillicons.dev/icons?i=html,css,java" />
 
 ### ⚙️ Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
+<img src="https://skillicons.dev/icons?i=,github,vscode,windows" />
 
 </div>
 
