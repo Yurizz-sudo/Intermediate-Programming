@@ -88,9 +88,7 @@ I enjoy watching Korean dramas, exploring different genres, and getting immersed
 
 ---
 
-### 🎬 Anime
-
-**⭐ Favorite Anime: 86 -EIGHTY SIX-**
+### **⭐ Favorite Anime: 86 -EIGHTY SIX-**
 
 <div align="center">
   
