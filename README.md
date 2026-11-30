@@ -105,7 +105,7 @@ I enjoy anime for its storytelling, characters, and imaginative worlds. One of m
 <div align="center">
 
 <!-- MOBILE LEGENDS -->
-<img src="./images/Games.jpg" width="300" alt="Mobile Legends">
+<img src="./images/Game.jpg" width="300" alt="Mobile Legends">
 
 </div>
 
