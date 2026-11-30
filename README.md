@@ -19,7 +19,7 @@
 
 ## 🌟 About Me
 
-Hello! I'm **Yurizz**, also known as **Yurizz-sudo**! 👋
+Hello! I'm **JOHN YURI B. QUIZON**, also known as **Yurizz-sudo**! 👋
 
 I'm an **ambivert** who enjoys a balance between socializing and spending time alone. I like connecting with people and sharing experiences, but I also appreciate having my own space to think, reflect, and recharge.
 
