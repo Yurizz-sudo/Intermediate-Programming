@@ -56,9 +56,6 @@ I believe there's always something new to learn, whether through experiences, ch
 - 🤖 Artificial Intelligence and Machine Learning
 - 💻 Software Development
 - 🌐 Web Development
-- 📊 Data Analytics and Business Intelligence
-- 🚀 Technology and Innovation
-
 ---
 
 <!-- ========================================= -->
@@ -115,8 +112,6 @@ I enjoy playing Mobile Legends during my free time. It's one of the games I play
 
 ### **📖 Favorite Manga: Wistoria: Wind and Sword**
 <div align="center">
-
-<img src="./images/manga.jpg" width="85%" alt="Manga"/>
 
 <!-- MANGA -->
 <img src="./images/Manga.jpg" width="300" alt="Manga">
