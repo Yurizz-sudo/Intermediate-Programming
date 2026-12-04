@@ -144,7 +144,7 @@ Here are some of my academic activities, programming exercises, and projects tha
 
 **Intermediate Programming**
 
-[2D Array]  (https://github.com/Yurizz-sudo/Intermediate-Programming) - Two-Dimensional Array: Row Sum, Column Sum, and Diagonal Sum
+[2D Array](https://github.com/Yurizz-sudo/Intermediate-Programming) - Two-Dimensional Array: Row Sum, Column Sum, and Diagonal Sum
 
 [3D Array](https://github.com/Yurizz-sudo/Intermediate-Programming) - Three-Dimensional Array: Element Count and Total Sum
 
