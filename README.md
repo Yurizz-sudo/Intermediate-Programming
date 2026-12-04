@@ -142,7 +142,8 @@ Here are some of my academic activities, programming exercises, and projects tha
 
 **Intermediate Programming**
 
-[Midterm Lab Task #1](https://github.com/Yurizz-sudo/Intermediate-Programming) - Two-Dimensional Array: Row Sum, Column Sum, and Diagonal Sum
+[Midterm Lab Task #1](https://github.com/Yurizz-sudo/Intermediate-ProgrammingIntermediate-Programming/MIDTERM
+/THREE DIMENTIONAL.pdf) - Two-Dimensional Array: Row Sum, Column Sum, and Diagonal Sum
 [Midterm Lab Task #2](https://github.com/Yurizz-sudo/Intermediate-Programming) - Three-Dimensional Array: Total Sum and Element Count
 ---
 
