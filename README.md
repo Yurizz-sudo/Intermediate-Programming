@@ -132,8 +132,6 @@ I enjoy reading manga and discovering different genres, stories, and interesting
 I also enjoy reading manhwa, especially exploring its unique art styles, characters, and storylines.
 
 ---
-
-
 <!-- ========================================= -->
 <!--                MY PROJECTS                -->
 <!-- ========================================= -->
@@ -146,13 +144,9 @@ Here are some of my academic activities, programming exercises, and projects tha
 
 **Intermediate Programming**
 
-- [Intermediate-Programming Repository](https://github.com/Yurizz-sudo/Intermediate-Programming) – My programming activities and exercises.
+[2D Array]  (https://github.com/Yurizz-sudo/Intermediate-Programming) - Two-Dimensional Array: Row Sum, Column Sum, and Diagonal Sum
 
-### 🚀 Personal Projects
-
-More projects coming soon as I continue learning, experimenting, and improving my programming skills.
-
-[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yurizz-sudo?tab=repositories)
+[3D Array](https://github.com/Yurizz-sudo/Intermediate-Programming) - Three-Dimensional Array: Element Count and Total Sum
 
 ---
 
