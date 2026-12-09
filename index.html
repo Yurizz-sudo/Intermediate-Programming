@@ -8,9 +8,6 @@
     <title>Yurizz-sudo | Personal Portfolio</title>
 
     <style>
-        /* =========================
-           GLOBAL STYLES
-        ========================== */
         * {
             margin: 0;
             padding: 0;
@@ -41,9 +38,7 @@
             transition: 0.3s ease;
         }
 
-        /* =========================
-           NAVIGATION
-        ========================== */
+        /* NAVIGATION */
         header {
             position: sticky;
             top: 0;
@@ -90,47 +85,113 @@
             cursor: pointer;
         }
 
-        /* =========================
-           HERO
-        ========================== */
+        /* HOME / HERO */
         .hero {
+            position: relative;
             min-height: 85vh;
             display: flex;
             align-items: center;
             padding: 80px 10%;
-            background: linear-gradient(
-                135deg,
-                #0f172a,
-                #312e81,
-                #1e3a5f
-            );
+            overflow: hidden;
+            background:
+                radial-gradient(
+                    circle at 80% 45%,
+                    rgba(129, 140, 248, 0.20),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    135deg,
+                    #0f172a 0%,
+                    #211d4b 55%,
+                    #102b45 100%
+                );
         }
 
         .hero-content {
-            max-width: 750px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns:
+                minmax(0, 1.25fr)
+                minmax(260px, 0.75fr);
+            align-items: center;
+            gap: clamp(35px, 7vw, 90px);
+        }
+
+        .hero-text {
+            max-width: 700px;
         }
 
         .subtitle {
             color: var(--purple);
             letter-spacing: 4px;
             font-weight: bold;
+            font-size: 14px;
         }
 
         .hero h1 {
-            font-size: clamp(40px, 7vw, 68px);
-            margin: 10px 0;
+            font-size: clamp(38px, 5.5vw, 68px);
+            line-height: 1.12;
+            margin: 12px 0;
+            overflow-wrap: anywhere;
         }
 
         .hero h2 {
             color: var(--accent-light);
-            font-size: 27px;
+            font-size: clamp(20px, 2.4vw, 27px);
             margin-bottom: 20px;
         }
 
-        .hero p {
+        .hero-text > p:not(.subtitle) {
             color: var(--muted);
+            max-width: 580px;
+            font-size: 16px;
         }
 
+        /* PROFILE PICTURE */
+        .hero-photo-wrap {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-photo-wrap::before {
+            content: "";
+            position: absolute;
+            width: min(340px, 90%);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: rgba(167, 139, 250, 0.16);
+            filter: blur(28px);
+        }
+
+        .hero-photo {
+            position: relative;
+            z-index: 1;
+            width: min(100%, 320px);
+            height: 380px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 28px;
+            border: 3px solid rgba(167, 139, 250, 0.85);
+            box-shadow:
+                0 18px 55px rgba(0, 0, 0, 0.38),
+                0 0 28px rgba(129, 140, 248, 0.20);
+        }
+
+        .hero-photo-wrap::after {
+            content: "";
+            position: absolute;
+            inset: 12px -12px -12px 12px;
+            border: 1px solid rgba(56, 189, 248, 0.55);
+            border-radius: 28px;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* BUTTONS */
         .hero-buttons {
             margin-top: 30px;
             display: flex;
@@ -160,9 +221,7 @@
             opacity: 0.85;
         }
 
-        /* =========================
-           GENERAL SECTIONS
-        ========================== */
+        /* GENERAL SECTIONS */
         .section {
             padding: 80px 10%;
         }
@@ -183,9 +242,7 @@
             background: #17243b;
         }
 
-        /* =========================
-           SKILLS
-        ========================== */
+        /* SKILLS */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(
@@ -212,9 +269,7 @@
             border-color: var(--purple);
         }
 
-        /* =========================
-           PROJECTS
-        ========================== */
+        /* PROJECTS */
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(
@@ -258,9 +313,7 @@
             text-decoration: underline;
         }
 
-        /* =========================
-           EXPERIENCE
-        ========================== */
+        /* EDUCATION */
         .timeline-item {
             background: var(--card);
             padding: 25px;
@@ -278,9 +331,7 @@
             font-size: 14px;
         }
 
-        /* =========================
-           HOBBIES
-        ========================== */
+        /* HOBBIES */
         .hobby-grid {
             display: grid;
             grid-template-columns: repeat(
@@ -320,9 +371,7 @@
             color: var(--muted);
         }
 
-        /* =========================
-           CONTACT
-        ========================== */
+        /* CONTACT */
         .contact {
             text-align: center;
         }
@@ -349,9 +398,7 @@
             color: var(--background);
         }
 
-        /* =========================
-           FOOTER
-        ========================== */
+        /* FOOTER */
         footer {
             text-align: center;
             padding: 25px;
@@ -359,9 +406,7 @@
             color: #94a3b8;
         }
 
-        /* =========================
-           MOBILE RESPONSIVENESS
-        ========================== */
+        /* MOBILE RESPONSIVENESS */
         @media (max-width: 768px) {
             .menu-toggle {
                 display: block;
@@ -383,7 +428,32 @@
             }
 
             .hero {
-                min-height: 75vh;
+                min-height: auto;
+                padding: 65px 7%;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 42px;
+                text-align: center;
+            }
+
+            .hero-photo-wrap {
+                grid-row: 1;
+            }
+
+            .hero-photo {
+                width: min(72vw, 260px);
+                height: 300px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-text > p:not(.subtitle) {
+                margin-left: auto;
+                margin-right: auto;
             }
 
             .section {
@@ -426,28 +496,41 @@
         <!-- HOME -->
         <section id="home" class="hero">
             <div class="hero-content">
-                <p class="subtitle">HELLO, I'M</p>
 
-                <h1>JOHN YURI B. QUIZON</h1>
+                <div class="hero-text">
+                    <p class="subtitle">HELLO, I'M</p>
 
-                <h2>Aspiring Student Developer | Problem Solver</h2>
+                    <h1>JOHN YURI B. QUIZON</h1>
 
-                <p>
-                    Welcome to my personal portfolio!
-                    I'm an aspiring Student developer who enjoys
-                    exploring technology, solving problems,
-                    and continuously learning new things.
-                </p>
+                    <h2>Aspiring Student Developer | Problem Solver</h2>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn primary">
-                        View My Projects
-                    </a>
+                    <p>
+                        Welcome to my personal portfolio!
+                        I'm an aspiring student developer who enjoys
+                        exploring technology, solving problems,
+                        and continuously learning new things.
+                    </p>
 
-                    <a href="#contact" class="btn secondary">
-                        Contact Me
-                    </a>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary">
+                            View My Projects
+                        </a>
+
+                        <a href="#contact" class="btn secondary">
+                            Contact Me
+                        </a>
+                    </div>
                 </div>
+
+                <!-- YOUR PROFILE PICTURE -->
+                <div class="hero-photo-wrap">
+                    <img
+                        src="images/profile.png"
+                        alt="Portrait of John Yuri B. Quizon"
+                        class="hero-photo"
+                    >
+                </div>
+
             </div>
         </section>
 
@@ -483,7 +566,7 @@ A little bit of everything, always learning, and always finding my own way.
         </section>
 
         <!-- PROJECTS -->
-        <section id="projects/activities" class="section">
+        <section id="projects" class="section">
             <h2>💻 My GitHub Projects</h2>
 
             <p>
@@ -560,7 +643,7 @@ A little bit of everything, always learning, and always finding my own way.
             </div>
         </section>
 
-        <!-- EXPERIENCE AND EDUCATION -->
+        <!-- EDUCATION AND EXPERIENCE -->
         <section id="experience" class="section">
             <h2>🎓 Education & Experience</h2>
 
@@ -753,4 +836,3 @@ A little bit of everything, always learning, and always finding my own way.
 
 </body>
 </html>
-
